@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Print Size & DPI Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="badge">Free Online Tool</div>
+
+      <h1>Print Size & DPI Calculator</h1>
+      <p class="subtitle">
+        Calculate perfect pixel dimensions for print-ready designs.
+      </p>
+
+      <div class="form-grid">
+        <div>
+          <label for="width">Width</label>
+          <input type="number" id="width" placeholder="Enter width" min="0" />
+        </div>
+
+        <div>
+          <label for="height">Height</label>
+          <input type="number" id="height" placeholder="Enter height" min="0" />
+        </div>
+
+        <div>
+          <label for="unit">Unit</label>
+          <select id="unit">
+            <option value="inch">Inch</option>
+            <option value="cm">Centimeter</option>
+            <option value="mm">Millimeter</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="dpi">DPI</label>
+          <select id="dpi">
+            <option value="72">72 DPI - Web Preview</option>
+            <option value="150">150 DPI - Medium Quality</option>
+            <option value="300" selected>300 DPI - Print Quality</option>
+            <option value="600">600 DPI - High Detail Print</option>
+          </select>
+        </div>
+      </div>
+
+      <button onclick="calculateSize()">Calculate Print Size</button>
+
+      <div id="result" class="result">
+        Enter your size and click calculate.
+      </div>
+
+      <a class="dh-button" href="https://digitalheroesco.com" target="_blank">
+        Built for Digital Heroes
+      </a>
+
+      <footer>
+        <p><strong>Your Name:</strong> Shrawani Pawar</p>
+        <p><strong>Email:</strong> shrawaniapawar@gmail.com</p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
